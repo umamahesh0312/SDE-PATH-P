@@ -1,0 +1,16 @@
+/* Sidebar custom styles */
+
+.sidebar-logo {
+  font-weight: bold;
+  font-size: 18px;
+  color: #fff;
+}
+
+.sidebar-menu-section {
+  margin-bottom: 8px;
+}
+
+.sidebar-item-active {
+  background-color: #e94560;
+  color: #fff;
+}

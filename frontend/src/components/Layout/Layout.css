@@ -1,0 +1,16 @@
+/* Layout custom styles */
+
+.layout-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.layout-main-content {
+  flex: 1;
+  background-color: #f5f5f5;
+}
+
+.layout-appbar {
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
